@@ -1,0 +1,14 @@
+
+file_format: "1"
+id: rect50
+name: rect50
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
+siblings:
+  - rect50_left
+  - rect50_right
