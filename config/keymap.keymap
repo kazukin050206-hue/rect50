@@ -3,6 +3,24 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    macros {
+        m_pass: m_pass {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&kp LS(F) &kp I &kp AT &kp N &kp A &kp T &kp S &kp U &kp M &kp E &kp LS(N3)>;
+        };
+
+        m_id: m_id {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&kp 0 &kp 7 &kp 2 &kp 0 &kp 7 &kp 2 &kp 5;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
