@@ -1,4 +1,3 @@
-
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 
@@ -17,7 +16,7 @@
             #binding-cells = <0>;
             wait-ms = <10>;
             tap-ms = <10>;
-            bindings = <&kp 0 &kp 7 &kp 2 &kp 0 &kp 7 &kp 2 &kp 5;
+            bindings = <&kp N0 &kp N7 &kp N2 &kp N0 &kp N7 &kp N2 &kp N5>;
         };
     };
 
