@@ -24,17 +24,17 @@
     combos {
         compatible = "zmk,combos";
 
-        // J と K の同時押しで左クリック（<Jの番号 Kの番号> に変更）
+        // J (19) + K (20) で左クリック
         combo_j_k_lclk {
             timeout-ms = <50>;
-            key-positions = <POS_J POS_K>;
+            key-positions = <19 20>;
             bindings = <&mkp LCLK>;
         };
 
-        // K と L の同時押しで右クリック（<Kの番号 Lの番号> に変更）
+        // K (20) + L (21) で右クリック
         combo_k_l_rclk {
             timeout-ms = <50>;
-            key-positions = <POS_K POS_L>;
+            key-positions = <20 21>;
             bindings = <&mkp RCLK>;
         };
     };
