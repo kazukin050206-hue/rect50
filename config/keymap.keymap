@@ -1,5 +1,6 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/pointing.h>
 
 / {
     macros {
@@ -17,6 +18,24 @@
             wait-ms = <10>;
             tap-ms = <10>;
             bindings = <&kp N0 &kp N7 &kp N2 &kp N0 &kp N7 &kp N2 &kp N5>;
+        };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        // J と K の同時押しで左クリック（<Jの番号 Kの番号> に変更）
+        combo_j_k_lclk {
+            timeout-ms = <50>;
+            key-positions = <POS_J POS_K>;
+            bindings = <&mkp LCLK>;
+        };
+
+        // K と L の同時押しで右クリック（<Kの番号 Lの番号> に変更）
+        combo_k_l_rclk {
+            timeout-ms = <50>;
+            key-positions = <POS_K POS_L>;
+            bindings = <&mkp RCLK>;
         };
     };
 
