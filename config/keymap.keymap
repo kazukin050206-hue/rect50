@@ -17,7 +17,7 @@
             #binding-cells = <0>;
             wait-ms = <10>;
             tap-ms = <10>;
-            bindings = <&kp N0 &kp N7 &kp N2 &kp N0 &kp N7 &kp N2 &kp N5>;
+            bindings = <&kp N0 &kp N7 &kp N2 &kp N0 &kp N7 &kp N5>;
         };
     };
 
